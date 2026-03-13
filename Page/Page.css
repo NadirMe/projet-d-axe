@@ -1,0 +1,239 @@
+.text {
+    text-align: center;
+    color: #000000;
+    padding-top: 1%;
+}
+
+.margin {
+    margin: 4%;
+}
+
+body.dark-mode .text {
+    color: #f1f1f1;
+}
+
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e6e6e6;
+    height: 700px;
+    flex-wrap: wrap;
+}
+
+body.dark-mode .container {
+    background-color: #282828;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e6e6e6;
+    height: 220px;
+    flex-wrap: wrap;
+}
+
+body.dark-mode .cardContainer {
+    background-color: #282828;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+}
+
+/* header */
+.header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 50px;
+    padding-left: 40px;
+    border-radius: 35px;
+    background-color: #bebebe;
+    height: 100px;
+    width: 100%;
+}
+
+body.dark-mode .header {
+    background-color: #515151;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20%;
+    align-content: space-between;
+    flex-wrap: nowrap;
+    flex-direction: row;
+}
+
+.booster {
+    padding: 3%;
+}
+
+.card {
+    padding: 4%;
+    width: 25%;
+}
+
+
+
+.menuBurger {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.logo {
+    width: 75px;
+    height: 50px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.img {
+    background-image: url(AllAnime.avif);
+    background-size: cover;
+    height: 400px;
+    width: 50%;
+}
+
+.content {
+    display: flex;
+    background-color: #f1f1f1;
+    flex-direction: row;
+    align-content: flex-end;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+body.dark-mode .content {
+    background-color: #000000;
+}
+
+.cardContent {
+    display: flex;
+    background-color: #f1f1f1;
+    flex-direction: row;
+    align-content: flex-end;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+body.dark-mode .cardContent {
+    background-color: #000000;
+}
+
+/* Footer */
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-content: flex-start;
+    background-color: #cecece;
+    height: 300px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+body.dark-mode .footer {
+    background-color: #393939;
+}
+
+.iconDiv {
+    text-align: center;
+}
+
+.icon {
+    width: 5%;
+    margin: 1%;
+    margin-top: 5%;
+    margin-bottom: 4%;
+}
+
+/* Menu Latéral */
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    background-color: #a0a0a0;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+body.dark-mode .sidenav {
+    background-color: #515151;
+}
+
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f1f1f1;
+    display: block;
+    transition: 0.3s;
+}
+
+body.dark-mode .sidenav a {
+    color: #000000;
+}
+
+.sidenav a:hover {
+    color: #000000;
+}
+
+body.dark-mode .sidenav a:hover {
+    color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+.link {
+    width: 160px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f1f1f1;
+    transition: 0.3s;
+}
+
+body.dark-mode .link {
+    color: #000000;
+}
+
+.link:hover {
+    color: #000000;
+}
+
+body.dark-mode .link:hover {
+    color: #f1f1f1;
+}
+
+.actualPageLink {
+    width: 160px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #000000;
+}
+
+body.dark-mode .actualPageLink {
+    color: #f1f1f1;
+}
